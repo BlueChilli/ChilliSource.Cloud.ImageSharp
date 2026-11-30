@@ -137,7 +137,7 @@ var artifactDirectory = "./artifacts/";
 var packageWhitelist = config.Value<JArray>("packageWhiteList").Values<string>();
 
 var buildSolution = config.Value<string>("solutionFile");
-// Release by default. The pipeline passes Debug until the Six Labors key validates: Debug builds only warn on a bad key.
+// Release unless --configuration says otherwise; a Release build needs the Six Labors key in sixlabors.lic.
 var configuration = Argument("configuration", "Release");
 // Macros
 Func<string> GetMSBuildLoggerArguments = () => {
