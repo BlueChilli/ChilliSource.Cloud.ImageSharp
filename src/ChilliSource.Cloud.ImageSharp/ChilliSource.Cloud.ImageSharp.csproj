@@ -18,17 +18,13 @@
     <Authors>BlueChilli Technology</Authors>
     <DocumentationFile>bin\$(Configuration)\$(TargetFramework)\$(AssemblyName).xml</DocumentationFile>
   </PropertyGroup>
-  
-  <PropertyGroup Condition="'$(Configuration)|$(TargetFramework)|$(Platform)'=='Debug|netstandard2.0|AnyCPU'">    
-    <DebugSymbols>true</DebugSymbols>
-  </PropertyGroup>
 
   <ItemGroup>
     <Compile Include="..\CommonAssemblyInfo.cs" Link="Properties\CommonAssemblyInfo.cs" />    
   </ItemGroup>
 
   <ItemGroup>
-    <PackageReference Include="ChilliSource.Cloud.Core" Version="2.0.0-alpha0183" />
+    <PackageReference Include="ChilliSource.Cloud.Core" Version="2.0.0-alpha0192" />
     <PackageReference Include="SixLabors.ImageSharp.Web" Version="3.3.0" />    
   </ItemGroup>
 </Project>
